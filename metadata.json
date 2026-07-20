@@ -1,0 +1,6 @@
+{
+  "name": "Unified Inventory",
+  "description": "A stunning, modern mobile inventory manager with reactive local database storage and live CameraX OCR price scanning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
